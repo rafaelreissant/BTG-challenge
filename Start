@@ -1,0 +1,6 @@
+sudo docker compose up
+Logar no mongodb compass com username e senha do compose
+acessar o localhost 15672 do rabbitMQ: user: guest e senha: guest
+
+Minuto atual: 15:30
+
